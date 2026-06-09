@@ -1,72 +1,80 @@
-# Privacy Policy for Gamerie
+# Gamerie — Privacy Policy
+**Last updated: June 08, 2026 — Effective: June 08, 2026**
 
-_Last Updated: September 15, 2025_
+## 1. Who we are
+Gamerie Corp ("Gamerie," "we," "us," or "our") is a company incorporated in Delaware, USA. Our registered address is 1111b South Governors Avenue, STE 58952, Dover, DE 19904, United States. We operate the Gamerie platform, including the website at gamerie.gg, related subdomains (such as mvp.gamerie.gg and tournaments.gamerie.gg), and associated mobile and web applications (together, the "Platform").
 
-Welcome to **Gamerie**! Your privacy is a top priority for us. This Privacy Policy is meant to help you understand what information we collect, why we collect it, and how you can update, manage, export, and delete your information. This policy is designed to comply with major privacy regulations, including Europe's General Data Protection Regulation (GDPR).
+For the purposes of the EU/UK General Data Protection Regulation (GDPR), Gamerie Corp is the **data controller** of your personal data. For data protection questions, contact us at: **privacy@gamerie.gg**
 
-By using the Gamerie Platform, you agree to the collection and use of information in accordance with this policy.
+## 2. The data we collect
+We collect the following categories of personal data:
 
-## 1. Information We Collect
+**You provide directly:**
 
-We collect information to provide a better, more personalized service for all our users. The types of information we collect can be broken down into three categories:
+- Account and profile data: name, surname, username, email address, phone number, date of birth, country/region, profile photo.
 
-### a) Information You Provide to Us:
+- Gaming profile data: games you play, platforms you use, teams you belong to, achievements, and other information you add to your profile.
 
-- **Account Information**: When you sign up for Gamerie, we collect essential information like your username, email address, password, and date of birth (for age verification).
-- **Profile Information**: You have control over what you add to your public profile. This may include your real name, in-game names (IGNs), team affiliations, preferred games and roles, career achievements, biographical details, links to your social media or streaming channels, and any content you upload, such as gameplay clips or profile pictures.
-- **Communications**: We collect the information you provide when you communicate with other users (e.g., direct messages) or when you contact our support team.
+- Content you post: feed posts, comments, clips, screenshots, and messages.
 
-### b) Information We Collect Automatically as You Use Our Services:
+- Tournament data: tournaments you enter, results, and where applicable, payment-related information processed by our payment provider.
 
-- **Usage Data**: We log your activity on our Platform. This includes the profiles you view, the teams you follow, the features you interact with, the content you post, and the time, frequency, and duration of your activities.
-- **Device and Log Information**: We collect information from the device you use to access Gamerie, including your IP address, operating system, browser type, device identifiers, and crash reports.
-- **Cookies and Similar Technologies**: We use cookies and similar technologies to help recognize you, remember your preferences, and improve your experience on our Platform.
+**Collected automatically:**
 
-## 2. How We Use Your Information
+- Usage and device data: IP address, device and browser type, pages viewed, actions taken, and similar analytics data.
 
-We use the information we collect for the following purposes:
+- Cookies and similar technologies: see our Cookie Policy.
 
-- **To Provide and Maintain Our Platform**: To operate our services, such as creating your account, displaying your profile, and enabling you to connect and communicate with others.
-- **To Personalize Your Experience**: To recommend potential teammates, scouts, teams, or content that we think you will find relevant and interesting.
-- **To Communicate With You**: To send you important service-related notifications, security alerts, and to respond to your questions and support requests.
-- **For Safety and Security**: To verify accounts, combat fraudulent or harmful conduct, investigate suspicious activity, and enforce our Terms of Service.
-- **To Improve Our Services**: To analyze how our users interact with the Platform so we can understand what's working, what isn't, and how to develop new features.
+**From third parties:**
 
-## 3. How We Share Your Information
+- If you connect a third-party gaming account (e.g. Steam, Riot Games), we may receive limited profile data from those services as you authorise.
 
-We are committed to protecting your privacy and do not sell your personal data. We may share your information only in these limited circumstances:
+## 3. Why we use your data
+| **Purpose** | **Legal basis (GDPR)** |
+|----|----|
+| Create and manage your account and profile | Performance of a contract |
+| Operate tournaments, brackets, and results | Performance of a contract |
+| Process payments and prize routing via Stripe Connect | Performance of a contract; legal obligation |
+| Communicate with you (service messages, updates) | Consent (marketing) / legitimate interests (service) |
+| Improve and secure the Platform, prevent fraud | Legitimate interests |
+| Build verified competitive records and aggregated insights | Legitimate interests |
+| Comply with legal obligations (KYC/AML where applicable) | Legal obligation |
 
-- **With Other Users**: Your public profile is, by its nature, visible to other users of the Gamerie Platform. You control what information is on your public profile.
-- **With Service Providers**: We use third-party companies and individuals to help us operate, provide, and improve our services (e.g., cloud hosting with Amazon Web Services, analytics services). These service providers have access to your information only to perform these tasks on our behalf and are obligated not to disclose or use it for any other purpose.
-- **For Legal Reasons**: We may disclose your information if we believe that it is reasonably necessary to comply with a law, regulation, legal process, or governmental request; to protect the safety of any person; to address fraud, security, or technical issues; or to protect our or our users' rights or property.
-- **Business Transfers**: If Gamerie is involved in a merger, acquisition, or sale of assets, your information may be transferred as part of that transaction. We will provide notice before your personal information is transferred and becomes subject to a different privacy policy.
+## 4. Verified competitive records and aggregated data
+A core part of Gamerie is building a verified record of competitive activity. Where you participate in tournaments and matches on the Platform, we record results and associated performance data tied to your profile.
 
-## 4. Your Rights and Data Controls (GDPR)
+We may create aggregated and de-identified datasets and insights from Platform activity — data from which individual users cannot reasonably be re-identified. Data concerning minors is excluded from any such datasets under all circumstances.
 
-You are in control of your personal information. If you are a resident of the European Economic Area (EEA), you have certain data protection rights, including:
+## 5. Who we share data with
+- **Service providers** acting on our behalf (hosting, analytics, email, identity verification, payments). These act under contract and only on our instructions.
 
-- **The Right to Access**: You have the right to request copies of your personal data.
-- **The Right to Rectification**: You can edit your profile information at any time. You also have the right to request that we correct any information you believe is inaccurate.
-- **The Right to Erasure (The "Right to be Forgotten")**: You have the right to request that we erase your personal data under certain conditions. You can delete your account at any time from your settings page.
-- **The Right to Data Portability**: You have the right to request that we transfer the data that we have collected to another organization, or directly to you, in a machine-readable format.
-- **The Right to Object**: You have the right to object to our processing of your personal data for certain purposes.
+- **Stripe Connect:** payments and prize disbursements are processed by Stripe. Your payment data is handled under Stripe's terms and privacy policy.
 
-To exercise any of these rights, please contact us at the email address below.
+- **Legal / safety:** where required by law, or to protect the rights, safety, and integrity of the Platform.
 
-## 5. Data Security and Retention
+We do **not** sell your identifiable personal data.
 
-We take security seriously and use appropriate technical and organizational measures to protect your data. However, no internet transmission is ever 100% secure.
-We retain your personal data for as long as your account is active or as needed to provide you with our services. We may also retain certain information to comply with our legal obligations or to resolve disputes.
+## 6. International transfers
+We operate globally and may transfer your data to countries outside your own, including the USA. Where we transfer data out of the EU/EEA/UK, we rely on appropriate safeguards including Standard Contractual Clauses.
 
-## 6. Children's Privacy
+## 7. How long we keep data
+We keep personal data for as long as your account is active and as needed for the purposes above, then delete or anonymise it, subject to legal retention requirements.
 
-Our Platform is not intended for use by children under the age of 16. We do not knowingly collect personal identifiable information from children under 16. If we become aware that we have collected personal information from a child under 16, we will take steps to delete that information.
+## 8. Your rights
+Depending on where you live, you may have the right to access, correct, delete, restrict, or object to processing of your data, to data portability, and to withdraw consent. EU/UK users have these rights under GDPR. Users in India (DPDP Act), Nigeria (NDPA), Kenya (DPA), and other regions have comparable rights under local law.
 
-## 7. Changes to This Privacy Policy
+To exercise your rights, contact: **privacy@gamerie.gg**
 
-We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date. For material changes, we may also notify you through the Platform or via email.
+You may also complain to your local data protection authority.
 
-## 8. Contact Us
+## 9. Children and minors
+Gamerie is not intended for children under 16. We apply age-gating and parental consent measures described in our Minors & Age-Gate Policy. We do not knowingly collect data from children below the applicable age without verifiable parental consent. Minors' data is excluded from all aggregated data products and any third-party sharing.
 
-If you have any questions, concerns, or requests regarding your privacy, please contact our Data Protection Officer at:
-**info@gamerie.gg**
+## 10. Security
+We use technical and organisational measures to protect your data. No system is perfectly secure and we cannot guarantee absolute security.
+
+## 11. Changes to this policy
+We may update this policy. We will post the new version with a revised "Last updated" date and, where required, notify you directly.
+
+## 12. Contact
+**Gamerie Corp** 1111b South Governors Avenue, STE 58952, Dover, DE 19904, United States Email: **privacy@gamerie.gg**
